@@ -1,4 +1,3 @@
-"""Web interface. Run with: streamlit run app.py"""
 import uuid
 
 import streamlit as st

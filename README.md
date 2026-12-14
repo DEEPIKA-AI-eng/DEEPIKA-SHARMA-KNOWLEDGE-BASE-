@@ -9,7 +9,7 @@ Upload your documents, ask questions, and get answers with their sources.
 - Says "I could not find that" when nothing matches
 - Blocks some risky questions and hides some passwords and keys
 - Needs approval before a document is deleted
-- Optional AWS Bedrock mode (not tested yet)
+
 
 ## Built with
 Python, Streamlit, LangGraph, SQLite

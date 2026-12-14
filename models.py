@@ -1,4 +1,3 @@
-"""The 'AI' parts: relevance scoring and answer writing, in local or Bedrock mode."""
 import json
 import math
 import re

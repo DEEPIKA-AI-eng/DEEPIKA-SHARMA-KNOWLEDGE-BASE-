@@ -1,9 +1,8 @@
-"""All settings in one place. Override any of them with environment variables."""
 import os
 from pathlib import Path
 
-OWNER_NAME = "Deepika Sharma"
-APP_NAME = f"{OWNER_NAME}'s Knowledge Assistant"
+DEEPIKA_SHARMA = "Deepika Sharma"
+APP_NAME = f"{DEEPIKA_SHARMA}'s Knowledge Assistant"
 
 DB_PATH = os.getenv("DB_PATH", str(Path(__file__).with_name("knowledge.db")))
 # "local" needs no accounts. "bedrock" uses AWS models.
@@ -16,3 +15,4 @@ MIN_SCORE = {"local": 0.10, "bedrock": 0.25}
 TOP_K = 4
 MEMORY_TURNS = 6
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024
+
